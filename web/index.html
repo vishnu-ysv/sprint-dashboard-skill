@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprint Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Sprint Dashboard</h1>
+            <div id="userInfo" class="user-info"></div>
+        </header>
+
+        <nav class="workflow-nav">
+            <button class="workflow-btn" data-workflow="standup">
+                📊 Daily Standup
+            </button>
+            <button class="workflow-btn" data-workflow="planning">
+                📋 Sprint Planning
+            </button>
+            <button class="workflow-btn" data-workflow="health">
+                💚 Health Check
+            </button>
+            <button class="workflow-btn" data-workflow="validation">
+                ✅ Validation
+            </button>
+        </nav>
+
+        <main id="content">
+            <div class="welcome">
+                <h2>Welcome to Sprint Dashboard</h2>
+                <p>Select a workflow above to get started</p>
+            </div>
+        </main>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
